@@ -1,0 +1,240 @@
+item_id,page_start,page_end,section,service,text_type,variant,speaker,incipit,included,w/ communion,reason_excluded,token_count,notes
+MASS_HDR_M0_01,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,Urnos ti Panagdaydayaw (No Awan Comulgar),N,N,header,0,section title (order of worship without communion)
+MASS_PTR_M0_01,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,pointer,-,-,"Cantaen ti Himno, Numero ___",N,N,pointer,0,external hymn
+MASS_RUB_M0_01,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Tumacder ti gimong.,N,N,rubric,0,
+MASS_EXHORT_M0_01,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,exhortation,-,Pastor,Iti nagan ti Ama ken ti Anac ken…,Y,N,-,11,Trinitarian invocation
+MASS_CHANT_M0_01,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Amen.,Y,N,-,1,
+MASS_EXHORT_M0_02,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,exhortation,-,Pastor,Dacayo nga ay-ayatec iti nagan ti…,Y,N,-,47,confession invitation
+MASS_CHANT_M0_02,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,A namarsua 'ti langit ken daga.,Y,N,-,6,
+MASS_EXHORT_M0_03,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,exhortation,-,Pastor,Kinunac: Ipudnoc dagiti lablabsingco iti Apo.,Y,N,-,6,
+MASS_CHANT_M0_03,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Ket pinacawanmo dagiti basbasolco.,Y,N,-,4,
+MASS_PRAYER_M0_01,3,3,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Pastor,Mannacabalin-amin a Dios a Namarsua ken…,Y,N,-,48,confession of sin (Pastor-led)
+MASS_PRAYER_M0_02,3,4,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Amin,"O manangngaasi unay a Dios, Sica…",Y,N,-,65,confession of sin (congregation); starts on p. 3 and ends on p. 4.
+MASS_EXHORT_M0_04,4,4,MASS,SERVICE_1_MASS_NO_COMMUNION,exhortation,-,Pastor,Ti Mannacabalin-amin a Dios a nailangitan…,Y,N,-,61,absolution
+MASS_CHANT_M0_04,4,4,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Amen.,Y,N,-,1,
+MASS_HDR_M0_02,4,4,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,TI INTROITA,N,N,header,0,
+MASS_RUB_M0_02,4,4,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,"Ti Pastor saoenna ti Introita, ket…",N,N,rubric,0,
+MASS_HDR_M0_03,4,4,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,GLORIA PATRI,N,N,header,0,
+MASS_CHANT_M0_05,4,4,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Gloria coma iti Ama ken 'ti…,Y,N,-,20,Gloria Patri
+MASS_HDR_M0_04,5,5,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,TI KYRIE,N,N,header,0,
+MASS_CHANT_M0_06,5,5,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Apo caasiannacam! Cristo caasiannacam! Apo caasiannacam!…,Y,N,-,6,Kyrie
+MASS_HDR_M0_05,5,5,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,TI GLORIA EXCELSIS,N,N,header,0,
+MASS_CHANT_M0_07,5,5,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Pastor,Gloria 'ti Dios idiay ngato!,Y,N,-,5,
+MASS_CHANT_M0_08,5,6,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,"Talna't daga naimbag a nakem: Dayawendaca,…",Y,N,-,77,long; spans pp. 5-6
+MASS_EXHORT_M0_05,6,6,MASS,SERVICE_1_MASS_NO_COMMUNION,exhortation,-,Pastor,Ti Apo maadda cadacay ita!,Y,N,-,5,
+MASS_CHANT_M0_09,6,6,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Casta met kenca.,Y,N,-,3,
+MASS_RUB_M0_03,6,6,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Agcararag ti Pastor iti napili a COLLECT.,N,N,rubric,0,
+MASS_CHANT_M0_10,6,6,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Amen.,Y,N,-,1,
+MASS_RUB_M0_04,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Agtugaw ti gimong.,N,N,rubric,0,
+MASS_RUB_M0_05,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Basaen ti Pastor ti napili a SURAT,N,N,rubric,0,
+MASS_RUB_M0_06,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,"Calpasanna, basaen ti Pastor ti GRADUAL.",N,N,rubric,0,
+MASS_CHANT_M0_11,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Aleluya! Aleluya! Aleluya!,Y,N,-,3,
+MASS_RUB_M0_07,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Tumacder ti gimong.,N,N,rubric,0,
+MASS_RUB_M0_08,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Ipacdaar ti Pastor ti capitulo ken…,N,N,rubric,0,
+MASS_CHANT_M0_12,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Tan-oc kenca O Apo!,Y,N,-,4,
+MASS_RUB_M0_09,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,"Basaen ti Pastor ti EVANGELIO, wenno Naimbag a Damag.",N,N,rubric,0,
+MASS_CHANT_M0_13,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Dayaw Kenca O Cristo!,Y,N,-,4,
+MASS_HDR_M0_06,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,TI PAMMATI DAGITI APOSTOLES,N,N,header,0,section heading (Apostles' Creed)
+MASS_CRED_M0_01,7,7,MASS,SERVICE_1_MASS_NO_COMMUNION,creed,-,Amin,"Mamatiac iti Dios Ama a Mannacabalin-amin,…",Y,N,-,104,"Apostles' Creed (not Creda Nicia) - confirm inclusion; handwritten 'Hymn - 60' beside the end; pencil underlines on 'Apotayo', 'mangucom', 'biag nga agnanayon'"
+MASS_PTR_M0_02,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,pointer,-,-,"Cantaen ti Himno, Numero ___",N,N,pointer,0,external hymn
+MASS_HDR_M0_07,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,TI SERMON,N,N,header,0,
+MASS_RUB_M0_10,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,"Calpasanna, cuna ti Pastor:",N,N,rubric,0,
+MASS_EXHORT_M0_06,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,exhortation,-,Pastor,Ti talna ti Dios a mangdaeg…,Y,N,-,20,
+MASS_CHANT_M0_14,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Itdem O Dios ti nadalus a…,Y,N,-,29,
+MASS_RUB_M0_11,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Maurnong dagiti daton.,N,N,rubric,0,
+MASS_RUB_M0_12,8,8,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,Agcararag ti Pastor:,N,N,rubric,0,
+MASS_PRAYER_M0_03,8,10,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Pastor,"Mannacabalin-amin Agnanayon a Dios, Sica a…",Y,N,-,376,offertory/intercession prayer; starts on p. 8 and ends on p. 10. p. 8-9 join: p. 8 ends '...bendicionmo.' and p. 9 begins lowercase 'naidagaan...' (as printed)
+MASS_RUB_M0_13,10,10,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,(Ditoy mabalin a mainayon dagiti dadduma…,N,N,rubric,0,optional additions direction
+MASS_PRAYER_M0_04,10,10,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Pastor,Ket gapu ta gangannaet ken agpagpagnacami…,Y,N,-,83,continuation of the offertory prayer after the optional-additions rubric; Pastor inferred
+MASS_HDR_M0_08,10,10,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,TI CARARAG NGA AMAMI,N,N,header,0,
+MASS_PRAYER_M0_05,10,10,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Amin,"Amami nga addaca sadi langit, madaydayaw…",Y,N,-,65,Lord's Prayer
+MASS_PTR_M0_03,10,10,MASS,SERVICE_1_MASS_NO_COMMUNION,pointer,-,-,"Cantaen ti Himno, Numero _____",N,N,pointer,0,external hymn
+MASS_HDR_M0_09,10,10,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,CARARAG A MAIPUON ITI SAO,N,N,header,0,
+MASS_PRAYER_M0_06,10,11,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Pastor,"Bendito nga Apo, Sica a nangted…",Y,N,-,79,prayer for illumination (option 1); Pastor inferred; starts on p. 10 and ends on p. 11.
+MASS_RUB_M0_14,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,rubric,-,-,- wenno -,N,N,rubric,0,alternative prayer indicator
+MASS_HDR_M0_10,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,CARARAG NGA MAIPAAY ITI IGLESIA,N,N,header,0,
+MASS_PRAYER_M0_07,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,prayer,-,Pastor,"Itdem iti Iglesiam, dawatenmi Kenca, Mannacabalin-amin…",Y,N,-,85,prayer for the church (option 2); Pastor inferred
+MASS_CHANT_M0_15,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Amen.,Y,N,-,1,
+MASS_HDR_M0_11,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,header,-,-,PAMMENDICION,N,N,header,0,
+MASS_BENED_M0_01,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,benediction,-,Pastor,Ti Apo bendicionannaca ken salimetmetannaca. Ti…,Y,N,-,26,Aaronic Benediction (Num 6:24-26)
+MASS_CHANT_M0_16,11,11,MASS,SERVICE_1_MASS_NO_COMMUNION,chant,-,Gimong,Amen. Amen. Amen.,Y,N,-,3,
+MASS_HDR_M1_01,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,Urnos ti Panagdaydayaw (No Adda Comulgar),N,Y,header,0,section title
+MASS_PTR_M1_01,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,pointer,-,-,"Cantaen ti Himno, Numero ___",N,Y,pointer,0,external hymn
+MASS_RUB_M1_01,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Tumacder ti gimong.,N,Y,rubric,0,
+MASS_EXHORT_M1_01,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Iti nagan ti Ama ken Anac ken ti…,Y,Y,-,10,Trinitarian invocation
+MASS_CHANT_M1_02,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Amen.,Y,Y,-,1,
+MASS_EXHORT_M1_02,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Dacayo nga ay-ayatec iti nagan ti Apo!…,Y,Y,-,47,confession invitation
+MASS_CHANT_M1_03,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,A namarsua 'ti langit ken daga.,Y,Y,-,6,
+MASS_EXHORT_M1_03,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Kinunac: Ipudnoc dagiti lablabsingco iti Apo.,Y,Y,-,6,
+MASS_CHANT_M1_04,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Ket pinacawanmo dagiti basbasolco.,Y,Y,-,4,
+MASS_PRAYER_M1_01,12,12,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Amin,"O Mannacabalin-amin a Dios, manangngaasi nga Ama…",Y,Y,-,82,confession of sin
+MASS_EXHORT_M1_04,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Itoy a panangipudnoyo cadagiti basbasolyo…,Y,Y,-,53,absolution
+MASS_CHANT_M1_05,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Amen.,Y,Y,-,1,
+MASS_HDR_M1_02,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI INTROITA,N,Y,header,0,
+MASS_RUB_M1_02,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Ti Pastor saoenna ti Introita…,N,Y,rubric,0,
+MASS_HDR_M1_03,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,GLORIA PATRI,N,Y,header,0,
+MASS_CHANT_M1_06,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Gloria coma iti Ama ken 'ti Anac ken…,Y,Y,-,20,
+MASS_HDR_M1_04,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI KYRIE,N,Y,header,0,
+MASS_CHANT_M1_07,13,13,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Apo caasiannacam! Cristo Caasiannacam!…,Y,Y,-,6,Kyrie; note spelling caasiannacam
+MASS_HDR_M1_05,14,14,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI GLORIA EXCELSIS,N,Y,header,0,
+MASS_CHANT_M1_08,14,14,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Gloria ti Dios idiay ngato!,Y,Y,-,5,
+MASS_CHANT_M1_09,14,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,"Talna't daga, naimbag a nakem!…",Y,Y,-,77,long; spans pp. 14-15
+MASS_EXHORT_M1_05,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Ti Apo maadda cadacay ita!,Y,Y,-,5,
+MASS_CHANT_M1_10,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Casta met kenca.,Y,Y,-,3,
+MASS_RUB_M1_03,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Agcararag ti Pastor iti napili a COLLECT.,N,Y,rubric,0,
+MASS_CHANT_M1_11,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Amen.,Y,Y,-,1,
+MASS_RUB_M1_04,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Agtugaw ti gimong.,N,Y,rubric,0,
+MASS_RUB_M1_05,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Basaen ti Pastor ti napili a SURAT.,N,Y,rubric,0,
+MASS_RUB_M1_06,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,"Calpasan, basaen ti Pastor ti Gradual.",N,Y,rubric,0,
+MASS_CHANT_M1_12,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Aleluya! Aleluya! Aleluya!,Y,Y,-,3,
+MASS_RUB_M1_07,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Tumacder ti gimong.,N,Y,rubric,0,
+MASS_RUB_M1_08,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Ipacdaar ti Pastor ti capitulo…,N,Y,rubric,0,
+MASS_CHANT_M1_13,15,15,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Tan-oc Kenca O Apo!,Y,Y,-,4,
+MASS_RUB_M1_09,16,16,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Basaen ti Pastor ti Evangelio…,N,Y,rubric,0,
+MASS_CHANT_M1_14,16,16,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Dayaw Kenca O Cristo!,Y,Y,-,4,
+MASS_HDR_M1_06,16,16,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,CREDA NICIA,N,Y,header,0,
+MASS_CRED_M1_01,16,16,MASS,SERVICE_2_MASS_WITH_COMMUNION,creed,-,Amin,Mamatiac iti maymaysa a Dios…,Y,Y,-,229,
+MASS_PTR_M1_02,16,16,MASS,SERVICE_2_MASS_WITH_COMMUNION,pointer,-,-,"Cantaen ti Himno, Numero ___",N,Y,pointer,0,
+MASS_HDR_M1_07,16,16,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI SERMON,N,Y,header,0,
+MASS_RUB_M2_01,17,17,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,"Calpasan, cuna ti Pastor:",N,Y,rubric,0,performance direction
+MASS_EXHORT_M2_01,17,17,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Ti talna ti Dios a mangdaeg ti amin…,Y,Y,-,20,post-sermon blessing (Phil 4:7); standardized as exhortation (matching p. 8 MASS_EXHORT_M0_06) to reserve benediction for closing service blessings
+MASS_CHANT_M2_01,17,17,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Itdem O Dios ti nadalus a puso; ket…,Y,Y,-,29,explicit [Chant] in source
+MASS_RUB_M2_02,17,17,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Maurnong dagiti daton.,N,Y,rubric,0,performance direction
+MASS_RUB_M2_03,17,17,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Agcararag ti Pastor:,N,Y,rubric,0,performance direction
+MASS_PRAYER_M2_01,17,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Pastor,"Mannacabalin-amin ken manangngaasi a Dios, Ama ti Apomi…",Y,Y,-,565,general prayer; one item across pages 17–19
+MASS_PTR_M2_01,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,pointer,-,-,"Cantaen ti Himno, Numero",N,Y,pointer,0,performance direction
+MASS_HDR_M2_01,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,URNOS TI CEREMONIA TI COMULGAR,N,Y,header,0,section heading
+MASS_RUB_M2_04,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Tumacder ti gimong inggana malpas ti AGNUS DEI,N,Y,rubric,0,performance direction
+MASS_CHANT_M2_02,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Ti Apo maadda cadacay ita.,Y,Y,-,5,"preface versicle; chant classification follows sample, not explicitly marked in source"
+MASS_CHANT_M2_03,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Casta met Ken-ca.,Y,Y,-,3,explicit [Chant] in source
+MASS_CHANT_M2_04,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Itangadyot' puspusoyo.,Y,Y,-,2,"preface versicle; chant classification follows sample, not explicitly marked in source"
+MASS_CHANT_M2_05,19,19,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Itangadmi iti Apo.,Y,Y,-,3,explicit [Chant] in source
+MASS_CHANT_M2_06,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Agyamantayo iti Apo a Diostayo.,Y,Y,-,5,"preface versicle; chant classification follows sample, not explicitly marked in source"
+MASS_CHANT_M2_07,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Isut' rumbeng nga aramiden.,Y,Y,-,4,explicit [Chant] in source
+MASS_PREFACE_M2_01,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,-,Pastor,"Kinapudnona a maicari, maiparbeng, ken nasayaat iti amin…",Y,Y,-,28,common preface opening; not explicitly marked chant
+MASS_RUB_M2_05,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,(Isaona ti maitutup a sarita wenno Prefacio),N,Y,rubric,0,performance direction
+MASS_PREFACE_M2_02,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Adviento,Pastor,A ti dalanna insagana ni Juan Bautista a…,Y,Y,-,40,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_03,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Pascua,Pastor,Ta iti misterio ti Sao a nagbalin a…,Y,Y,-,38,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_04,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Aldaw Dagiti Tallo Nga Ari,Pastor,Ket ita padayawandaca gapu ta inbaonmo cadacami ti…,Y,Y,-,23,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_05,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Cuaresma,Pastor,Ket idiay cruz intedmo ti pannacaisalacan cadagiti tattao…,Y,Y,-,48,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_06,20,20,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Panagungar,Pastor,Ngem nangruna casapulan a dacami padayawandaca gapu ti…,Y,Y,-,54,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_07,21,21,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Aldaw Ti Iyu-uli,Pastor,A calpasan ti panagungarna nagparang cadagiti amin a…,Y,Y,-,24,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_08,21,21,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Aldaw Ti Pentecostes,Pastor,Nga immuli iti ngato dagiti langlangit ket iti…,Y,Y,-,42,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_09,21,21,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Trinidad,Pastor,"Ket Sica, agraman ti Bugbugtong nga Anacmo ken…",Y,Y,-,41,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_10,21,21,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,Aldaw Dagiti Apostoles Ken Evangelistas,Pastor,Gapu ta simamael nga inturayan ken sinalacnibam ti…,Y,Y,-,26,seasonal proper preface; Pastor inferred from surrounding preface
+MASS_PREFACE_M2_11,21,21,MASS,SERVICE_2_MASS_WITH_COMMUNION,preface,-,Pastor,"Ngarud, makiranudcami cadagiti angeles ken panguloen dagiti angeles…",Y,Y,-,28,common preface conclusion; Pastor inferred
+MASS_CHANT_M2_08,21,21,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Amin,"Santo, Santo, Santo O Dios, ti buybuyot; Langit…",Y,Y,-,17,explicit [Chant] in source
+MASS_CHANT_M2_09,22,22,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Amin,"O Bendito, O Bendito, Bendito ti umay 'ti…",Y,Y,-,16,explicit [Chant] in source
+MASS_HDR_M2_02,22,22,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI CARARAG NGA AMAMI,N,Y,header,0,section heading
+MASS_PRAYER_M2_02,22,22,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Pastor,"Amami nga addaca sadi langit, madaydayaw coma ti…",Y,Y,-,53,Lord’s Prayer; pastor portion
+MASS_CHANT_M2_10,22,22,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Amin,"Ta 'cuam ti pagarian, ken pannacabalin, ken ti…",Y,Y,-,11,explicit [Chant] in source
+MASS_PRAYER_M2_03,22,22,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Pastor,"Ni Apo Jesu-Cristo, iti daydi met laeng a…",Y,Y,-,40,Words of Institution; excerpt ends after bread formula
+MASS_PRAYER_M3_01,23,23,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Pastor,Casta met inalana ti copa idi calpasan ti…,Y,Y,-,49,Words of Institution; cup formula (continues from p. 22)
+MASS_HDR_M3_01,23,23,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI PAX DOMINI,N,Y,header,0,section heading
+MASS_CHANT_M3_01,23,23,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Ti cappia' ti Apo maadda cadacayo nga agnanayon.,Y,Y,-,8,Pax Domini versicle
+MASS_CHANT_M3_02,23,23,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Amen.,Y,Y,-,1,explicit [Chant] in source
+MASS_HDR_M3_02,23,23,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI AGNUS DEI,N,Y,header,0,section heading
+MASS_CHANT_M3_03,23,23,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Amin,"Cristo, Corderot' Dios, anangiccat basol ti lubong, caasiannacami.…",Y,Y,-,26,Agnus Dei; explicit [Chant] in source
+MASS_HDR_M3_03,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI PANAGIWARAS,N,Y,header,0,section heading
+MASS_RUB_M3_01,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,"Iti bayat ti panagiwaras, cantaen ti gimong ti maysa wenno dua a Himno.",N,Y,rubric,0,performance direction
+MASS_RUB_M3_02,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Ti Pastor itedna ti tinapay ket cunana:,N,Y,rubric,0,performance direction
+MASS_EXHORT_M3_01,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,"Alaenyo, canenyo; daytoy ti pudno a bagi ni…",Y,Y,-,33,distribution formula (bread); Pastor inferred from rubric
+MASS_RUB_M3_03,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Itedna ti copa ket cunana met:,N,Y,rubric,0,performance direction
+MASS_EXHORT_M3_02,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,"Alaenyo, inumenyo; daytoy ti pudno a dara ni…",Y,Y,-,32,distribution formula (cup); Pastor inferred from rubric
+MASS_RUB_M3_04,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,"Iti ipapanaw dagiti agcomulgar, cunaen ti Pastor:",N,Y,rubric,0,performance direction
+MASS_EXHORT_M3_03,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,exhortation,-,Pastor,Incayo a sitatalna.,Y,Y,-,3,communion dismissal; Pastor inferred from rubric
+MASS_RUB_M3_05,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,Calpasan ti panagiwaras tumacder ti gimong ket saoen wenno icantada:,N,Y,rubric,0,performance direction
+MASS_HDR_M3_04,24,24,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI NUNC DIMITTIS,N,Y,header,0,section heading
+MASS_CHANT_M3_04,24,25,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Amin,Apo palabusamon a sitatalna daytoy adipenmo. Ta nakitanan…,Y,Y,-,44,Nunc Dimittis; explicit [Chant] in source; spans pp. 24–25
+MASS_CHANT_M3_05,25,25,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Agyamancayo iti Apo ta Isu naimbag.,Y,Y,-,6,post-communion versicle
+MASS_CHANT_M3_06,25,25,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Agnanayon latta ti asina.,Y,Y,-,4,explicit [Chant] in source
+MASS_PRAYER_M3_02,25,25,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Pastor,"Itdenmi ti panagyaman Kenca, Mannacabalin-amin a Dios, ta…",Y,Y,-,62,post-communion thanksgiving prayer (option 1)
+MASS_RUB_M3_06,25,25,MASS,SERVICE_2_MASS_WITH_COMMUNION,rubric,-,-,- wenno -,N,Y,rubric,0,alternative prayer indicator
+MASS_PRAYER_M3_03,25,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,prayer,-,Pastor,"O dios nga Ama, puon ken pagtaudan dagiti…",Y,Y,-,90,post-communion thanksgiving prayer (option 2); spans pp. 25–26
+MASS_CHANT_M3_07,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Amen.,Y,Y,-,1,explicit [Chant] in source
+MASS_CHANT_M3_08,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Ti Apo maadda cadacay ita.,Y,Y,-,5,salutation versicle
+MASS_CHANT_M3_09,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Casta met Kenca.,Y,Y,-,3,explicit [Chant] in source
+MASS_CHANT_M3_10,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Pastor,Benditoentayo ti Apo.,Y,Y,-,3,Benedicamus versicle
+MASS_CHANT_M3_11,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Yaman ken Dios.,Y,Y,-,3,explicit [Chant] in source
+MASS_HDR_M3_05,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,header,-,-,TI PAMMENDICION,N,Y,header,0,section heading
+MASS_BENED_M3_01,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,benediction,-,Pastor,Ti Apo bendicionannaca ken salimetmetannaca!…,Y,Y,-,26,Aaronic Benediction (Num 6:24–26)
+MASS_CHANT_M3_12,26,26,MASS,SERVICE_2_MASS_WITH_COMMUNION,chant,-,Gimong,Amen! Amen! Amen!,Y,Y,-,3,explicit [Chant] in source
+MORNING_HDR_M3_01,27,27,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,Urnos ti Panagdaydayaw Iti Agsapa,N,N,header,0,section title (Order of Morning Worship)
+MORNING_RUB_M3_01,27,27,MORNING,SERVICE_3_MORNING_MATINS,rubric,-,-,Mabalin a macanta ti maysa a himno,N,N,rubric,0,optional hymn direction
+MORNING_CHANT_M3_01,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Pastor,"Luctam, Apo, dagitoy bibigco.",Y,N,-,4,opening versicle (Ps 51:15)
+MORNING_CHANT_M3_02,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Ket idaydayawnacanto toy ngiwatco.,Y,N,-,4,versicle response
+MORNING_CHANT_M3_03,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Pastor,"Darasem, Apo Dios, ti mangispal caniac.",Y,N,-,6,versicle (Ps 70:1)
+MORNING_CHANT_M3_04,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,"Darasem, ti mangarayat caniac, Apo.",Y,N,-,5,versicle response
+MORNING_CHANT_M3_05,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Gloria coma iti Ama ken 'ti Anac ken…,Y,N,-,21,Gloria Patri with Aleluya
+MORNING_HDR_M3_02,27,27,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI PANGAWIS,N,N,header,0,Invitatory header
+MORNING_CHANT_M3_06,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Pastor,Umaycayo ta agdaydayawtayo iti Apo.,Y,N,-,5,Invitatory versicle
+MORNING_CHANT_M3_07,27,27,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Isut' namarsua cadatay,Y,N,-,3,Invitatory response; explicit [Chant] in source
+MORNING_HDR_M4_01,28,28,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI VENITE,N,N,header,0,section heading
+MORNING_HYMN_M4_01,28,28,MORNING,SERVICE_3_MORNING_MATINS,hymn,-,Gimong,1. Umaycayo cantaantayo ni Jehova; Idir-itayo iti Bato…,Y,N,-,103,
+MORNING_RUB_M4_01,29,29,MORNING,SERVICE_3_MORNING_MATINS,rubric,-,-,Macanta ti maysa nga himno.,N,N,rubric,0,performance direction
+MORNING_HDR_M4_02,29,29,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI SALMO,N,N,header,0,section heading
+MORNING_RUB_M4_02,29,29,MORNING,SERVICE_3_MORNING_MATINS,rubric,-,-,"Maibasa ti Salmo ken macanta wenno maisarita ti ""Gloria coma...""",N,N,rubric,0,performance direction
+MORNING_HDR_M4_03,29,29,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI LECCION,N,N,header,0,section heading
+MORNING_CHANT_M4_01,29,29,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Pastor,"Ngem Sica, Apo caasiannacami.",Y,N,-,4,
+MORNING_CHANT_M4_02,29,29,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Yaman Ken-ca Apo.,Y,N,-,3,explicit [Chant] in source
+MORNING_HDR_M4_04,29,29,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI SERMON,N,N,header,0,section heading
+MORNING_RUB_M4_03,29,29,MORNING,SERVICE_3_MORNING_MATINS,rubric,-,-,Mabalin a maurnong dagiti daton.,N,N,rubric,0,performance direction
+MORNING_RUB_M4_04,29,29,MORNING,SERVICE_3_MORNING_MATINS,rubric,-,-,Macanta ti maysa a himno.,N,N,rubric,0,performance direction
+MORNING_HDR_M4_05,29,29,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI TE DEUM LAUDAMUS,N,N,header,0,section heading
+MORNING_HYMN_M4_02,29,30,MORNING,SERVICE_3_MORNING_MATINS,hymn,-,Gimong,1 Daydayawendaca Dios nga Apomi. Agdaydayaw ti lubong…,Y,N,-,182,
+MORNING_HYMN_M4_03,31,31,MORNING,SERVICE_3_MORNING_MATINS,hymn,-,Gimong,14 Iturayam ken batakem iti agnanayon. 15 Inaldaw…,Y,N,-,26,
+MORNING_HDR_M4_06,31,31,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI KYRIE,N,N,header,0,section heading
+MORNING_CHANT_M4_03,31,31,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,"Apo, caasyannacam. Cristo, caasyannacam. Apo, caasyannacam.",Y,N,-,6,explicit [Chant] in source
+MORNING_HDR_M4_07,32,32,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI CARARAG TI APO,N,N,header,0,section heading
+MORNING_PRAYER_M4_01,32,32,MORNING,SERVICE_3_MORNING_MATINS,prayer,-,Amin,"Amami nga addaca sadi langit, madaydayaw coma ti…",Y,N,-,66,
+MORNING_HDR_M4_08,32,32,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI CABLAAW,N,N,header,0,section heading
+MORNING_CHANT_M4_04,32,32,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Pastor,Ti Apo adda ita cadacayo.,Y,N,-,5,
+MORNING_CHANT_M4_05,32,32,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Casta met Kenca.,Y,N,-,3,
+MORNING_HDR_M4_09,32,32,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI CARARAG A MAIPANGGEP ITI PARABUR,N,N,header,0,section heading
+MORNING_PRAYER_M4_02,32,32,MORNING,SERVICE_3_MORNING_MATINS,prayer,-,Pastor,"Nailangitan nga Amami, a mannacabalin ken agnanayon a…",Y,N,-,61,collect/prayer for grace (morning)
+MORNING_CHANT_M4_06,32,32,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Amen.,Y,N,-,1,explicit [Chant] in source
+MORNING_HDR_M5_01,33,33,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI BENEDICAMUS,N,N,header,0,versicle header
+MORNING_CHANT_M5_01,33,33,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Pastor,Benditoentayo ti Apo.,Y,N,-,3,Benedicamus versicle
+MORNING_CHANT_M5_02,33,33,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Yaman ken Dios.,Y,N,-,3,Benedicamus response (Deo gratias)
+MORNING_HDR_M5_02,33,33,MORNING,SERVICE_3_MORNING_MATINS,header,-,-,TI PAMMENDICION,N,N,header,0,benediction header
+MORNING_BENED_M5_01,33,33,MORNING,SERVICE_3_MORNING_MATINS,benediction,-,Pastor,Ti parabur ni Apo Jesu-Cristo ken ti ayat…,Y,N,-,20,Apostolic Benediction (2 Cor 13:14)
+MORNING_CHANT_M5_03,33,33,MORNING,SERVICE_3_MORNING_MATINS,chant,-,Gimong,Amen.,Y,N,-,1,Benediction response
+MORNING_RUB_M5_01,33,33,MORNING,SERVICE_3_MORNING_MATINS,rubric,-,-,(Cararag a naulimec.),N,N,rubric,0,silent prayer direction
+EVENING_HDR_M5_03,34,34,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,Urnos ti Panagdaydayaw iti Rabii,N,N,header,0,section title (Order of Evening Worship)
+EVENING_RUB_M5_02,34,34,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Mabalin a macanta ti maysa a himno.),N,N,rubric,0,optional hymn direction
+EVENING_CHANT_M5_01,34,34,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Pastor,"Luctam, Apo, dagitoy bibigco.",Y,N,-,4,opening versicle (Ps 51:15)
+EVENING_CHANT_M5_02,34,34,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Ket idaydayawnacanto toy ngiwatco.,Y,N,-,4,versicle response
+EVENING_CHANT_M5_03,34,34,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Pastor,"Darasem, Apo Dios, ti mangispal caniac.",Y,N,-,6,versicle (Ps 70:1)
+EVENING_CHANT_M5_04,34,34,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,"Darasem ti mangarayat caniac, Apo.",Y,N,-,5,versicle response
+EVENING_CHANT_M5_05,34,34,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Gloria coma iti ama ken 'ti Anac ken…,Y,N,-,21,Gloria Patri with Aleluya
+EVENING_HDR_M5_04,34,34,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI SALMO,N,N,header,0,psalm header
+EVENING_RUB_M5_03,34,34,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Mabasa ti Salmo ken macanta wenno maisarita…,N,N,rubric,0,psalm instruction rubric
+EVENING_HDR_M5_05,34,34,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI LECCION,N,N,header,0,scripture lesson header
+EVENING_RUB_M5_04,34,34,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Maibasa ti Leccion.),N,N,rubric,0,lection instruction rubric
+EVENING_CHANT_M5_06,34,34,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Pastor,"Ngem Sica, Apo, caasiannacami.",Y,N,-,4,"post-lection versicle (Tu autem, Domine)"
+EVENING_CHANT_M5_07,35,35,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,"Yaman Kenca, Apo.",Y,N,-,3,post-lection response (Deo gratias)
+EVENING_RUB_M5_05,35,35,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Macanta ti maysa a himno.),N,N,rubric,0,pre-sermon hymn rubric
+EVENING_HDR_M5_06,35,35,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI SERMON,N,N,header,0,sermon header
+EVENING_RUB_M5_06,35,35,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Mabalin a maurnong dagiti daton.),N,N,rubric,0,offering collection rubric
+EVENING_RUB_M5_07,35,35,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Macanta ti maysa a himno.),N,N,rubric,0,post-sermon hymn rubric
+EVENING_CHANT_M5_08,35,35,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Pastor,Toy cararagco agtarus cadi a cas incienso…,Y,N,-,9,vesper versicle (Ps 141:2)
+EVENING_CHANT_M5_09,35,35,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Ti panangitanggayac iti ima cas daton ti malem.,Y,N,-,8,versicle response (Ps 141:2)
+EVENING_HDR_M5_07,35,35,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI NUNC DIMITTIS,N,N,header,0,canticle header
+EVENING_HYMN_M5_01,35,35,EVENING,SERVICE_4_EVENING_VESPERS,hymn,-,Amin,Apo palubosamon a sitatalna daytoy adipenmo…,Y,N,-,42,Nunc Dimittis (Lk 2:29–32)
+EVENING_HDR_M5_08,36,36,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI KYRIE,N,N,header,0,Kyrie header
+EVENING_CHANT_M5_10,36,36,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,"Apo, caasyannacam. Cristo, caasyannacam…",Y,N,-,6,Kyrie; note spelling caasyannacam
+EVENING_HDR_M5_09,36,36,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI CARARAG TI APO,N,N,header,0,The Lord's Prayer header
+EVENING_PRAYER_M5_01,36,36,EVENING,SERVICE_4_EVENING_VESPERS,prayer,-,Amin,"Amami nga addaca sadi langit, madaydayaw coma…",Y,N,-,66,The Lord's Prayer (Pater Noster)
+EVENING_HDR_M5_10,36,36,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI CABLAAW,N,N,header,0,Salutation header
+EVENING_CHANT_M5_11,36,36,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Pastor,Ti Apo adda ita cadacayo.,Y,N,-,5,Salutation versicle (Dominus vobiscum)
+EVENING_CHANT_M5_12,36,36,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Casta met Kenca.,Y,N,-,3,Salutation response
+EVENING_HDR_M5_11,36,36,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI CARARAG A MAIPUON ITI CAPPIA,N,N,header,0,Collect for Peace header
+EVENING_PRAYER_M5_02,36,36,EVENING,SERVICE_4_EVENING_VESPERS,prayer,-,Pastor,"Apo Dios, a Sica ti pagtaudan dagiti amin…",Y,N,-,79,Collect for Peace
+EVENING_CHANT_M5_13,37,37,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Amen.,Y,N,-,1,Collect for Peace response (completing p. 36)
+EVENING_HDR_M5_12,37,37,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI BENEDICAMUS,N,N,header,0,versicle header
+EVENING_CHANT_M5_14,37,37,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Pastor,Benditoentayo ti Apo.,Y,N,-,3,Benedicamus versicle
+EVENING_CHANT_M5_15,37,37,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Yaman ken Dios.,Y,N,-,3,Benedicamus response (Deo gratias)
+EVENING_HDR_M5_13,37,37,EVENING,SERVICE_4_EVENING_VESPERS,header,-,-,TI PAMMENDICION,N,N,header,0,benediction header
+EVENING_BENED_M5_01,37,37,EVENING,SERVICE_4_EVENING_VESPERS,benediction,-,Pastor,Ti parabur ni Apo Jesu-Cristo ken ti ayat…,Y,N,-,20,Apostolic Benediction (2 Cor 13:14)
+EVENING_CHANT_M5_16,37,37,EVENING,SERVICE_4_EVENING_VESPERS,chant,-,Gimong,Amen.,Y,N,-,1,Benediction response
+EVENING_RUB_M5_08,37,37,EVENING,SERVICE_4_EVENING_VESPERS,rubric,-,-,(Cararag a naulimec.),N,N,rubric,0,silent prayer direction

@@ -1,0 +1,34 @@
+# Raw source page photographs and converted scans (excluded from public redistribution)
+*.heic
+*.HEIC
+3-11/
+converted_images/
+
+# Local full-text corpus bundles, private drafts, and legacy full-text builders
+corpus/
+add_renzo_pages_3_11.py
+build_corpus_files.py
+build_brent_format.py
+create_app.py
+transcription_editor.html
+
+# Local PDFs, Word manuscripts, and private paper drafts/notes
+*.pdf
+*.docx
+paper/DAYAW_Paper_Complete_Draft.md
+paper/DAYAW_Paper_Undergraduate_Draft.md
+paper/Sections_I_to_IV_Errata.md
+paper/Slides_18_19_Content.md
+scripts/generate_paper_docx.py
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

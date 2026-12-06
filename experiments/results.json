@@ -1,0 +1,612 @@
+{
+  "seed": 42,
+  "task1_speaker": {
+    "models": [
+      {
+        "model": "Majority Baseline",
+        "accuracy": 0.4672,
+        "macro_f1": 0.2123,
+        "weighted_f1": 0.2975
+      },
+      {
+        "model": "Word TF-IDF + MultinomialNB",
+        "accuracy": 0.8102,
+        "macro_f1": 0.6104,
+        "weighted_f1": 0.7812
+      },
+      {
+        "model": "Word TF-IDF + LogReg",
+        "accuracy": 0.8467,
+        "macro_f1": 0.7698,
+        "weighted_f1": 0.8409
+      },
+      {
+        "model": "Word TF-IDF + LinearSVC",
+        "accuracy": 0.854,
+        "macro_f1": 0.7827,
+        "weighted_f1": 0.8481
+      },
+      {
+        "model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+        "accuracy": 0.854,
+        "macro_f1": 0.783,
+        "weighted_f1": 0.8483
+      },
+      {
+        "model": "Word+Char TF-IDF + LinearSVC",
+        "accuracy": 0.854,
+        "macro_f1": 0.783,
+        "weighted_f1": 0.8483
+      },
+      {
+        "model": "Word+Char+LogLen + LinearSVC",
+        "accuracy": 0.8248,
+        "macro_f1": 0.7544,
+        "weighted_f1": 0.8199
+      }
+    ],
+    "best_detail": {
+      "best_model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+      "accuracy": 0.854,
+      "macro_f1": 0.783,
+      "weighted_f1": 0.8483,
+      "labels": [
+        "Pastor",
+        "Gimong",
+        "Amin"
+      ],
+      "confusion_matrix": [
+        [
+          60,
+          3,
+          1
+        ],
+        [
+          9,
+          51,
+          0
+        ],
+        [
+          5,
+          2,
+          6
+        ]
+      ],
+      "per_class": {
+        "Pastor": {
+          "precision": 0.8108,
+          "recall": 0.9375,
+          "f1": 0.8696,
+          "support": 64
+        },
+        "Gimong": {
+          "precision": 0.9107,
+          "recall": 0.85,
+          "f1": 0.8793,
+          "support": 60
+        },
+        "Amin": {
+          "precision": 0.8571,
+          "recall": 0.4615,
+          "f1": 0.6,
+          "support": 13
+        }
+      }
+    },
+    "normalization_ablation": [
+      {
+        "model": "Word TF-IDF + LinearSVC",
+        "raw_accuracy": 0.854,
+        "norm_accuracy": 0.854,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.7827,
+        "norm_macro_f1": 0.7827,
+        "delta_macro_f1": 0.0
+      },
+      {
+        "model": "Word+Char TF-IDF + LinearSVC",
+        "raw_accuracy": 0.854,
+        "norm_accuracy": 0.854,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.783,
+        "norm_macro_f1": 0.783,
+        "delta_macro_f1": 0.0
+      },
+      {
+        "model": "Word+Char+LogLen + LinearSVC",
+        "raw_accuracy": 0.8248,
+        "norm_accuracy": 0.8248,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.7544,
+        "norm_macro_f1": 0.7544,
+        "delta_macro_f1": 0.0
+      }
+    ]
+  },
+  "task2a_discourse_5class": {
+    "models": [
+      {
+        "model": "Majority Baseline",
+        "accuracy": 0.6058,
+        "macro_f1": 0.1509,
+        "weighted_f1": 0.4571
+      },
+      {
+        "model": "Word TF-IDF + MultinomialNB",
+        "accuracy": 0.708,
+        "macro_f1": 0.3682,
+        "weighted_f1": 0.6191
+      },
+      {
+        "model": "Word TF-IDF + LogReg",
+        "accuracy": 0.8613,
+        "macro_f1": 0.7741,
+        "weighted_f1": 0.8596
+      },
+      {
+        "model": "Word TF-IDF + LinearSVC",
+        "accuracy": 0.8832,
+        "macro_f1": 0.7973,
+        "weighted_f1": 0.8776
+      },
+      {
+        "model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+        "accuracy": 0.9124,
+        "macro_f1": 0.8415,
+        "weighted_f1": 0.9067
+      },
+      {
+        "model": "Word+Char TF-IDF + LinearSVC",
+        "accuracy": 0.8978,
+        "macro_f1": 0.8125,
+        "weighted_f1": 0.8918
+      },
+      {
+        "model": "Word+Char+LogLen + LinearSVC",
+        "accuracy": 0.8905,
+        "macro_f1": 0.7928,
+        "weighted_f1": 0.8858
+      }
+    ],
+    "best_detail": {
+      "best_model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+      "accuracy": 0.9124,
+      "macro_f1": 0.8415,
+      "weighted_f1": 0.9067,
+      "labels": [
+        "chant",
+        "prayer",
+        "exhortation",
+        "preface",
+        "other_liturgical"
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          8,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          5
+        ]
+      ],
+      "per_class": {
+        "chant": {
+          "precision": 0.9318,
+          "recall": 0.988,
+          "f1": 0.9591,
+          "support": 83
+        },
+        "prayer": {
+          "precision": 0.8421,
+          "recall": 0.8889,
+          "f1": 0.8649,
+          "support": 18
+        },
+        "exhortation": {
+          "precision": 0.8235,
+          "recall": 0.9333,
+          "f1": 0.875,
+          "support": 15
+        },
+        "preface": {
+          "precision": 1.0,
+          "recall": 0.7273,
+          "f1": 0.8421,
+          "support": 11
+        },
+        "other_liturgical": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 10
+        }
+      }
+    },
+    "normalization_ablation": [
+      {
+        "model": "Word TF-IDF + LinearSVC",
+        "raw_accuracy": 0.8832,
+        "norm_accuracy": 0.8832,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.7973,
+        "norm_macro_f1": 0.7973,
+        "delta_macro_f1": 0.0
+      },
+      {
+        "model": "Word+Char TF-IDF + LinearSVC",
+        "raw_accuracy": 0.8978,
+        "norm_accuracy": 0.8978,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.8125,
+        "norm_macro_f1": 0.8125,
+        "delta_macro_f1": 0.0
+      },
+      {
+        "model": "Word+Char+LogLen + LinearSVC",
+        "raw_accuracy": 0.8905,
+        "norm_accuracy": 0.8978,
+        "delta_accuracy": 0.0073,
+        "raw_macro_f1": 0.7928,
+        "norm_macro_f1": 0.8138,
+        "delta_macro_f1": 0.021
+      }
+    ]
+  },
+  "task2b_discourse_7class_loocv": {
+    "models": [
+      {
+        "model": "Majority Baseline",
+        "accuracy": 0.6058,
+        "macro_f1": 0.1078,
+        "weighted_f1": 0.4571
+      },
+      {
+        "model": "Word TF-IDF + MultinomialNB",
+        "accuracy": 0.7226,
+        "macro_f1": 0.2749,
+        "weighted_f1": 0.6337
+      },
+      {
+        "model": "Word TF-IDF + LogReg",
+        "accuracy": 0.8686,
+        "macro_f1": 0.8073,
+        "weighted_f1": 0.8728
+      },
+      {
+        "model": "Word TF-IDF + LinearSVC",
+        "accuracy": 0.8978,
+        "macro_f1": 0.8389,
+        "weighted_f1": 0.8928
+      },
+      {
+        "model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+        "accuracy": 0.9489,
+        "macro_f1": 0.8773,
+        "weighted_f1": 0.9464
+      },
+      {
+        "model": "Word+Char TF-IDF + LinearSVC",
+        "accuracy": 0.9489,
+        "macro_f1": 0.876,
+        "weighted_f1": 0.9441
+      },
+      {
+        "model": "Word+Char+LogLen + LinearSVC",
+        "accuracy": 0.9489,
+        "macro_f1": 0.8734,
+        "weighted_f1": 0.9444
+      }
+    ],
+    "best_detail": {
+      "best_model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+      "accuracy": 0.9489,
+      "macro_f1": 0.8773,
+      "weighted_f1": 0.9464,
+      "labels": [
+        "chant",
+        "prayer",
+        "exhortation",
+        "preface",
+        "benediction",
+        "hymn",
+        "creed"
+      ],
+      "confusion_matrix": [
+        [
+          81,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "per_class": {
+        "chant": {
+          "precision": 0.9529,
+          "recall": 0.9759,
+          "f1": 0.9643,
+          "support": 83
+        },
+        "prayer": {
+          "precision": 0.9474,
+          "recall": 1.0,
+          "f1": 0.973,
+          "support": 18
+        },
+        "exhortation": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655,
+          "support": 15
+        },
+        "preface": {
+          "precision": 1.0,
+          "recall": 0.9091,
+          "f1": 0.9524,
+          "support": 11
+        },
+        "benediction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "hymn": {
+          "precision": 0.3333,
+          "recall": 0.25,
+          "f1": 0.2857,
+          "support": 4
+        },
+        "creed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      }
+    },
+    "normalization_ablation": [
+      {
+        "model": "Word TF-IDF + LinearSVC",
+        "raw_accuracy": 0.8978,
+        "norm_accuracy": 0.8978,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.8389,
+        "norm_macro_f1": 0.8389,
+        "delta_macro_f1": 0.0
+      },
+      {
+        "model": "Word+Char TF-IDF + LinearSVC",
+        "raw_accuracy": 0.9489,
+        "norm_accuracy": 0.9489,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.876,
+        "norm_macro_f1": 0.876,
+        "delta_macro_f1": 0.0
+      },
+      {
+        "model": "Word+Char+LogLen + LinearSVC",
+        "raw_accuracy": 0.9489,
+        "norm_accuracy": 0.9489,
+        "delta_accuracy": 0.0,
+        "raw_macro_f1": 0.8734,
+        "norm_macro_f1": 0.8734,
+        "delta_macro_f1": 0.0
+      }
+    ]
+  },
+  "task3_filtering": {
+    "incipit_only": [
+      {
+        "model": "Majority Baseline",
+        "accuracy": 0.5732,
+        "macro_f1": 0.3644,
+        "y_precision": 0.5732,
+        "y_recall": 1.0,
+        "y_f1": 0.7287
+      },
+      {
+        "model": "Word TF-IDF + LogReg",
+        "accuracy": 0.9749,
+        "macro_f1": 0.9744,
+        "y_precision": 0.9852,
+        "y_recall": 0.9708,
+        "y_f1": 0.9779
+      },
+      {
+        "model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+        "accuracy": 0.9833,
+        "macro_f1": 0.9829,
+        "y_precision": 0.9854,
+        "y_recall": 0.9854,
+        "y_f1": 0.9854
+      },
+      {
+        "model": "Surface+Char TF-IDF + LinearSVC",
+        "accuracy": 0.9958,
+        "macro_f1": 0.9957,
+        "y_precision": 0.9928,
+        "y_recall": 1.0,
+        "y_f1": 0.9964
+      }
+    ],
+    "full_segment": [
+      {
+        "model": "Majority Baseline",
+        "accuracy": 0.5732,
+        "macro_f1": 0.3644,
+        "y_precision": 0.5732,
+        "y_recall": 1.0,
+        "y_f1": 0.7287
+      },
+      {
+        "model": "Word TF-IDF + LogReg",
+        "accuracy": 0.9791,
+        "macro_f1": 0.9787,
+        "y_precision": 0.9925,
+        "y_recall": 0.9708,
+        "y_f1": 0.9815
+      },
+      {
+        "model": "Char-wb (3-5g) TF-IDF + LinearSVC",
+        "accuracy": 0.9833,
+        "macro_f1": 0.9829,
+        "y_precision": 0.9926,
+        "y_recall": 0.9781,
+        "y_f1": 0.9853
+      },
+      {
+        "model": "Surface+Char TF-IDF + LinearSVC",
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "y_precision": 1.0,
+        "y_recall": 1.0,
+        "y_f1": 1.0
+      }
+    ]
+  },
+  "task4_bpe_and_lm": {
+    "bpe": {
+      "raw_diplomatic": {
+        "target_250": {
+          "mean_learned_vocab": 250.0,
+          "subword_fertility": 2.2559,
+          "fertility_std": 0.1174,
+          "continuation_ratio": 0.4235
+        },
+        "target_500": {
+          "mean_learned_vocab": 500.0,
+          "subword_fertility": 1.8221,
+          "fertility_std": 0.1266,
+          "continuation_ratio": 0.32
+        },
+        "target_1000": {
+          "mean_learned_vocab": 994.6,
+          "subword_fertility": 1.5405,
+          "fertility_std": 0.1285,
+          "continuation_ratio": 0.2253
+        }
+      },
+      "normalized_modern_k": {
+        "target_250": {
+          "mean_learned_vocab": 250.0,
+          "subword_fertility": 2.2839,
+          "fertility_std": 0.1211,
+          "continuation_ratio": 0.4233
+        },
+        "target_500": {
+          "mean_learned_vocab": 500.0,
+          "subword_fertility": 1.8336,
+          "fertility_std": 0.1249,
+          "continuation_ratio": 0.3212
+        },
+        "target_1000": {
+          "mean_learned_vocab": 994.2,
+          "subword_fertility": 1.5392,
+          "fertility_std": 0.1261,
+          "continuation_ratio": 0.2247
+        }
+      }
+    },
+    "language_models": {
+      "raw_diplomatic": {
+        "mean_train_vocab": 793.8,
+        "oov_rate": 0.1391,
+        "word_bigram_ppl": 196.69,
+        "word_trigram_ppl": 270.68,
+        "char_4gram_ppl": 4.091
+      },
+      "normalized_modern_k": {
+        "mean_train_vocab": 792.0,
+        "oov_rate": 0.1388,
+        "word_bigram_ppl": 195.1,
+        "word_trigram_ppl": 267.48,
+        "char_4gram_ppl": 4.087
+      }
+    }
+  }
+}

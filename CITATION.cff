@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "DAYAW: From Liturgical Text to Linguistic Data — Constructing an Annotated Ilocano Religious Corpus for Liturgical NLP"
+message: "If you use the DAYAW v1.0 manifest, annotation guidelines, or benchmark scripts in your research, please cite this repository."
+type: dataset
+authors:
+  - family-names: Baladad
+    given-names: Michael Justine
+    affiliation: Saint Louis University
+  - family-names: Cardenas
+    given-names: Aaron Miguel
+    affiliation: Saint Louis University
+  - family-names: Domalanta
+    given-names: Gian Marc
+    affiliation: Saint Louis University
+  - family-names: Javier
+    given-names: Narciso III
+    affiliation: Saint Louis University
+  - family-names: Menos
+    given-names: Brent
+    affiliation: Saint Louis University
+  - family-names: Sanchez
+    given-names: Kirk Cejay
+    affiliation: Saint Louis University
+repository-code: "https://github.com/narcisoJavier/dayaw-ilocano-liturgical-corpus"
+license: MIT
+year: 2026
+keywords:
+  - ilocano
+  - low-resource-nlp
+  - philippine-languages
+  - liturgical-corpus
+  - historical-orthography
+  - speaker-attribution
+  - text-classification

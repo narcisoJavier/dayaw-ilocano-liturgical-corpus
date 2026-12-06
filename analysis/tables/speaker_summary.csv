@@ -1,0 +1,4 @@
+speaker,items,item_pct,tokens,token_pct,vocab_v,ttr,guiraud_rttr,mean_len,median_len,std_len,min_len,max_len
+Pastor,64,46.72,2615,62.1,688,0.2631,13.454,40.86,21.5,83.3,2,565
+Gimong,60,43.8,763,18.12,221,0.2896,8.001,12.72,3.5,29.28,1,182
+Amin,13,9.49,833,19.78,222,0.2665,7.692,64.08,65,56.87,11,229

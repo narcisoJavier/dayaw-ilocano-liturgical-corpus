@@ -1,0 +1,6 @@
+category,tokens,token_pct,types
+archaic_c_qu_only,698,16.58,260
+modern_k_only,387,9.19,40
+both_native_c_and_k,82,1.95,17
+loan_only,84,1.99,29
+neutral,2960,70.29,559
