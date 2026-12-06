@@ -152,6 +152,8 @@ Tables D1 and D2 supplement Section V (Tables 9–11 and Figures 5–6) with exa
 
 ## Appendix E: Reproducibility, Implementation Details, and Release Artifacts
 
+- **Public Repository:** [https://github.com/narcisoJavier/dayaw-ilocano-liturgical-corpus](https://github.com/narcisoJavier/dayaw-ilocano-liturgical-corpus) — hosts the reproducible Python pipeline (`MIT` license), incipit-only public manifest (`data/dayaw_manifest_public.csv` and `.xlsx`), annotation/tokenization guidelines, Data Statement, derived statistics, and experiment outputs (`CC BY-NC 4.0` for metadata and documentation; full hymnal translations and raw page photos are omitted under Fair Use).
+
 All preprocessing, statistical audits, figure generation, and baseline experiments were implemented in deterministic Python (`Python 3.12.10`, `openpyxl 3.1.5`, `numpy 2.5.2`, `scipy 1.18.1`, `scikit-learn 1.9.0`, `matplotlib 3.11.1`) using a fixed random seed (`SEED = 42`).
 
 - **Tokenization Implementation:** Standalone hymn stanza numerals are removed using `(?:^|(?<=\s))\d+\.?(?=\s|$)`, and word tokens are extracted with `'?[A-Za-z]+(?:[-'][A-Za-z]+)*'?`, verified by an automated zero-dropped-character assertion.
